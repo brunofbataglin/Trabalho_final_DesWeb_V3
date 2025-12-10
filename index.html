@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de gastos</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    
+    <form id="form-register">
+        <label for="name">Informe seu nome:</label>
+        <input type="text" name="name" id="name" required><br>
+
+    
+        <label for="valor-adicionar">Adicione o Saldo Bancário recebido:</label>
+        <input type="number" name="add" id="valor-adicionar"><br>
+        
+
+        <label for="gasto">Digite os gastos:</label>
+        <input type="number" name="gasto" id="gasto"><br>
+
+        
+        <label for="date">Informe a data:</label>
+        <input type="date" name="date" id="date" required><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+
+    <div id="lista-gastos">
+        <div id="valor"></div>
+        <h2>Lista de Gastos:</h2>
+        <ul id="gastos-ul"></ul>
+    </div>
+
+    <button id="btn-excluir">Excluir tudo</button>
+
+
+    <script type="text/javascript" src="JS/controle.js"></script>
+
+
+
+</body>
+</html>
